@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="fil">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>10 Commandments of Polyamorous Relationships</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @keyframes hueShift {
+            0% { filter: hue-rotate(0deg); }
+            25% { filter: hue-rotate(90deg); }
+            50% { filter: hue-rotate(180deg); }
+            75% { filter: hue-rotate(270deg); }
+            100% { filter: hue-rotate(360deg); }
+        }
+
+        @keyframes glow {
+            0%, 100% { box-shadow: 0 0 20px rgba(255, 215, 0, 0.5); }
+            50% { box-shadow: 0 0 30px rgba(255, 105, 180, 0.8); }
+        }
+
+        .hue-animation {
+            animation: hueShift 2s ease-in-out infinite;
+        }
+
+        .glow-animation {
+            animation: glow 2s ease-in-out infinite;
+        }
+
+        .commandment-row:hover {
+            cursor: pointer;
+            transform: scale(1.02);
+            transition: all 0.3s ease;
+        }
+
+        .image-container {
+            display: none;
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            z-index: 1000;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 50px rgba(0,0,0,0.8);
+        }
+
+        .overlay {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.7);
+            z-index: 999;
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-white min-h-screen py-8">
+    <div class="container mx-auto px-4">
+        <h1 class="text-4xl font-bold text-center mb-8 text-yellow-400">10 Commandments of Polyamorous Relationships</h1>
+        
+        <table class="w-full max-w-4xl mx-auto bg-gray-800 rounded-lg overflow-hidden shadow-xl">
+            <thead>
+                <tr class="bg-gray-700">
+                    <th class="py-3 px-6 text-left">#</th>
+                    <th class="py-3 px-6 text-left">Commandment</th>
+                </tr>
+            </thead>
+            <tbody>
+                <!-- Commandment 1 -->
+                <tr class="commandment-row bg-gray-800 hover:bg-gray-700 border-b border-gray-700" data-commandment="1">
+                    <td class="py-4 px-6">1</td>
+                    <td class="py-4 px-6">Wag Makipagkantutan kayna ex monogamy.</td>
+                </tr>
+                
+                <!-- Commandment 2 -->
+                <tr class="commandment-row bg-gray-800 hover:bg-gray-700 border-b border-gray-700" data-commandment="2">
+                    <td class="py-4 px-6">2</td>
+                    <td class="py-4 px-6">Wag Gawing tanga ang kantutan para kayna ex bigamy kapag ex na iwan na yan.</td>
+                </tr>
+                
+                <!-- Commandment 3 -->
+                <tr class="commandment-row bg-gray-800 hover:bg-gray-700 border-b border-gray-700" data-commandment="3">
+                    <td class="py-4 px-6">3</td>
+                    <td class="py-4 px-6">Ang gusto nina third party iwan si ex para walang selos kasi akin ay akin.</td>
+                </tr>
+                
+                <!-- Commandment 4 -->
+                <tr class="commandment-row bg-gray-800 hover:bg-gray-700 border-b border-gray-700" data-commandment="4">
+                    <td class="py-4 px-6">4</td>
+                    <td class="py-4 px-6">Walang selosa kapag naiwan may natitirang putahe.</td>
+                </tr>
+                
+                <!-- Commandment 5 -->
+                <tr class="commandment-row bg-gray-800 hover:bg-gray-700 border-b border-gray-700" data-commandment="5">
+                    <td class="py-4 px-6">5</td>
+                    <td class="py-4 px-6">Ayoko sa babaeng taken na adultery iwan let go pass.</td>
+                </tr>
+                
+                <!-- Commandment 6 -->
+                <tr class="commandment-row bg-gray-800 hover:bg-gray-700 border-b border-gray-700" data-commandment="6">
+                    <td class="py-4 px-6">6</td>
+                    <td class="py-4 px-6">Hit natin age 30 para 100 karelasyon nayan.</td>
+                </tr>
+                
+                <!-- Commandment 7 -->
+                <tr class="commandment-row bg-gray-800 hover:bg-gray-700 border-b border-gray-700" data-commandment="7">
+                    <td class="py-4 px-6">7</td>
+                    <td class="py-4 px-6">age 40 1000 na mga karelasyon.</td>
+                </tr>
+                
+                <!-- Commandment 8 -->
+                <tr class="commandment-row bg-gray-800 hover:bg-gray-700 border-b border-gray-700" data-commandment="8">
+                    <td class="py-4 px-6">8</td>
+                    <td class="py-4 px-6">age 50 1 million jowa lahat imbitado sa concubinage party.</td>
+                </tr>
+                
+                <!-- Commandment 9 -->
+                <tr class="commandment-row bg-gray-800 hover:bg-gray-700 border-b border-gray-700" data-commandment="9">
+                    <td class="py-4 px-6">9</td>
+                    <td class="py-4 px-6">wag ka puro 1 is to 1 diretso impiyerno isang pag-ibig isang tanga</td>
+                </tr>
+                
+                <!-- Commandment 10 -->
+                <tr class="commandment-row bg-gray-800 hover:bg-gray-700" data-commandment="10">
+                    <td class="py-4 px-6">10</td>
+                    <td class="py-4 px-6">habambuhay mambabae ang goal ng move on is maraming isda lahat sila mahal ko sila. sila din reciprocate ng love ang pagiging faithful ay lahat imbitado kung may maiwan sila tanga mahalaga ako nagstay sa party. kapag sila nangabit hanap ako trillion at libo libo para bagong taon bagong ex kalimot era kaya polygamy era na kami!!!.. para kapag nabisto hindi ka wasak utak purol 50/50 may mas better para kayna ex!!!!</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- Image Overlay -->
+    <div class="overlay" id="overlay"></div>
+    <div class="image-container" id="imageContainer">
+        <img id="commandmentImage" src="" alt="Commandment Image" class="max-w-full h-auto rounded-lg">
+        <button onclick="closeImage()" class="mt-4 bg-red-600 hover:bg-red-700 text-white px-4 py-2 rounded">Close</button>
+    </div>
+
+    <script>
+        // Commandment images
+        const images = [
+            'https://picsum.photos/seed/poly1/600/400.jpg',
+            'https://picsum.photos/seed/poly2/600/400.jpg',
+            'https://picsum.photos/seed/poly3/600/400.jpg',
+            'https://picsum.photos/seed/poly4/600/400.jpg',
+            'https://picsum.photos/seed/poly5/600/400.jpg',
+            'https://picsum.photos/seed/poly6/600/400.jpg',
+            'https://picsum.photos/seed/poly7/600/400.jpg',
+            'https://picsum.photos/seed/poly8/600/400.jpg',
+            'https://picsum.photos/seed/poly9/600/400.jpg',
+            'https://picsum.photos/seed/poly10/600/400.jpg'
+        ];
+
+        // Commandment texts
+        const commandments = [
+            "Wag Makipagkantutan kayna ex monogamy.",
+            "Wag Gawing tanga ang kantutan para kayna ex bigamy kapag ex na iwan na yan.",
+            "Ang gusto nina third party iwan si ex para walang selos kasi akin ay akin.",
+            "Walang selosa kapag naiwan may natitirang putahe.",
+            "Ayoko sa babaeng taken na adultery iwan let go pass.",
+            "Hit natin age 30 para 100 karelasyon nayan.",
+            "age 40 1000 na mga karelasyon.",
+            "age 50 1 million jowa lahat imbitado sa concubinage party.",
+            "wag ka puro 1 is to 1 diretso impiyerno isang pag-ibig isang tanga",
+            "habambuhay mambabae ang goal ng move on is maraming isda lahat sila mahal ko sila. sila din reciprocate ng love ang pagiging faithful ay lahat imbitado kung may maiwan sila tanga mahalaga ako nagstay sa party. kapag sila nangabit hanap ako trillion at libo libo para bagong taon bagong ex kalimot era kaya polygamy era na kami!!!.. para kapag nabisto hindi ka wasak utak purol 50/50 may mas better para kayna ex!!!!"
+        ];
+
+        // Initialize speech synthesis
+        const synth = window.speechSynthesis;
+
+        function speakText(text) {
+            if (synth.speaking) {
+                synth.cancel();
+            }
+            
+            const utterance = new SpeechSynthesisUtterance(text);
+            utterance.lang = 'tl-PH'; // Tagalog language setting
+            utterance.rate = 0.9; // Slightly slower for clarity
+            utterance.pitch = 1;
+            utterance.volume = 1;
+            
+            synth.speak(utterance);
+        }
+
+        function showImage(commandmentNumber) {
+            const overlay = document.getElementById('overlay');
+            const imageContainer = document.getElementById('imageContainer');
+            const image = document.getElementById('commandmentImage');
+            
+            image.src = images[commandmentNumber - 1];
+            image.classList.add('hue-animation', 'glow-animation');
+            
+            overlay.style.display = 'block';
+            imageContainer.style.display = 'block';
+            
+            // Speak the commandment
+            speakText(commandments[commandmentNumber - 1]);
+        }
+
+        function closeImage() {
+            const overlay = document.getElementById('overlay');
+            const imageContainer = document.getElementById('imageContainer');
+            const image = document.getElementById('commandmentImage');
+            
+            overlay.style.display = 'none';
+            imageContainer.style.display = 'none';
+            image.classList.remove('hue-animation', 'glow-animation');
+            
+            // Stop speaking
+            if (synth.speaking) {
+                synth.cancel();
+            }
+        }
+
+        // Add click event listeners to all rows
+        document.querySelectorAll('.commandment-row').forEach(row => {
+            row.addEventListener('click', () => {
+                const commandmentNumber = parseInt(row.getAttribute('data-commandment'));
+                showImage(commandmentNumber);
+            });
+        });
+
+        // Close overlay when clicking outside
+        document.getElementById('overlay').addEventListener('click', closeImage);
+
+        // Initial setup - speak first commandment
+        window.addEventListener('load', () => {
+            setTimeout(() => {
+                speakText("Welcome to the 10 Commandments of Polyamorous Relationships");
+            }, 500);
+        });
+    </script>
+</body>
+</html>
